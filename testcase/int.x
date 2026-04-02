@@ -1,0 +1,25 @@
+
+# tac list
+
+0x5638bd136800	label main
+0x5638bd136850	begin int
+0x5638bd135850	var a
+0x5638bd135940	var b
+0x5638bd135a30	var c
+0x5638bd135b20	var d
+0x5638bd135de0	var t0
+0x5638bd1360d0	var t1
+0x5638bd1363c0	var t2
+0x5638bd135b90	input a
+0x5638bd135e30	t0 = a + 10
+0x5638bd135e80	b = t0
+0x5638bd136120	t1 = t0 - 20
+0x5638bd136170	c = t1
+0x5638bd136410	t2 = t1 * 30
+0x5638bd136460	d = t2
+0x5638bd1364d0	output a
+0x5638bd136540	output b
+0x5638bd1365b0	output c
+0x5638bd136620	output d
+0x5638bd136710	output L1
+0x5638bd1368a0	end

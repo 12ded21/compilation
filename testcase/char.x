@@ -1,0 +1,27 @@
+
+# tac list
+
+0x62379c72d8f0	label main
+0x62379c72d940	begin int
+0x62379c72c850	var a
+0x62379c72c940	var b
+0x62379c72ca30	var c
+0x62379c72cb20	var d
+0x62379c72d680	var t0
+0x62379c72cb90	input d
+0x62379c72ccf0	c = c
+0x62379c72ce50	b = b
+0x62379c72cec0	input a
+0x62379c72d200	goto L2
+0x62379c72d0a0	output L1
+0x62379c72d1b0	label L2
+0x62379c72d270	output a
+0x62379c72d2e0	output b
+0x62379c72d350	output c
+0x62379c72d3c0	output d
+0x62379c72d430	output L1
+0x62379c72d6d0	nop
+0x62379c72d720	a = a + 1
+0x62379c72d790	output a
+0x62379c72d800	output L1
+0x62379c72d990	end

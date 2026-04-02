@@ -1,0 +1,40 @@
+
+# tac list
+
+0x5bc8662976e0	label main
+0x5bc866297730	begin int
+0x5bc866295850	var i
+0x5bc866295940	var j
+0x5bc866296c60	var t3
+0x5bc866295c90	var t0
+0x5bc866296f60	var t4
+0x5bc866296170	var t1
+0x5bc866297260	var t5
+0x5bc866296650	var t2
+0x5bc8662959b0	input i
+0x5bc866296cb0	t3 = (i == 1)
+0x5bc866296e10	ifz t3 goto L3
+0x5bc866295ce0	t0 = i + 1
+0x5bc866295d30	j = t0
+0x5bc866295da0	output j
+0x5bc866295eb0	goto L1
+0x5bc866296dc0	label L3
+0x5bc866296fb0	t4 = (i == 2)
+0x5bc866297110	ifz t4 goto L4
+0x5bc8662961c0	t1 = i + 2
+0x5bc866296210	j = t1
+0x5bc866296280	output j
+0x5bc866296390	goto L1
+0x5bc8662970c0	label L4
+0x5bc8662972b0	t5 = (i == 3)
+0x5bc866297410	ifz t5 goto L5
+0x5bc8662966a0	t2 = i + 3
+0x5bc8662966f0	j = t2
+0x5bc866296760	output j
+0x5bc866296870	goto L1
+0x5bc8662973c0	label L5
+0x5bc8662969b0	output L2
+0x5bc866296ac0	goto L1
+0x5bc866297520	label L1
+0x5bc8662975f0	output L6
+0x5bc866297780	end

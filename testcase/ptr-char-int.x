@@ -1,0 +1,35 @@
+
+# tac list
+
+0x60f379d97d90	label main
+0x60f379d97de0	begin int
+0x60f379d96860	var a
+0x60f379d96950	var pa
+0x60f379d96a40	var b
+0x60f379d96b30	var i
+0x60f379d96c20	var pi
+0x60f379d96d10	var j
+0x60f379d97290	var t0
+0x60f379d97490	var t1
+0x60f379d97690	var t2
+0x60f379d97890	var t3
+0x60f379d96d80	input a
+0x60f379d96df0	input i
+0x60f379d97150	goto L2
+0x60f379d96fd0	output L1
+0x60f379d97100	label L2
+0x60f379d972e0	t0 = & a
+0x60f379d97330	pa = t0
+0x60f379d974e0	t1 = & i
+0x60f379d97530	pi = t1
+0x60f379d976e0	t2 = * pa
+0x60f379d97730	b = t2
+0x60f379d978e0	t3 = * pi
+0x60f379d97930	j = t3
+0x60f379d97b50	goto L3
+0x60f379d979f0	output L1
+0x60f379d97b00	label L3
+0x60f379d97bc0	output b
+0x60f379d97c30	output j
+0x60f379d97ca0	output L1
+0x60f379d97e30	end

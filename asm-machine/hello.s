@@ -1,0 +1,11 @@
+LOD R15, msg
+OTS
+END
+
+msg:
+DBN 72,1
+DBN 101,1
+DBN 108,1
+DBN 108,1
+DBN 111,1
+DBN 0,1
